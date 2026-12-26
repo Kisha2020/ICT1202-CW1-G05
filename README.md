@@ -6,7 +6,7 @@ Course: ICT 1202 – Programming Fundamentals
 Group: 05  
 Cohort: Evening  
 Programming Language: C  
-Compiler:** Dev-C++
+Compiler:Dev-C++
 
 Project Description
 This program calculates savings interest based on the customer's savings balance and determines the penalty for early withdrawal.
