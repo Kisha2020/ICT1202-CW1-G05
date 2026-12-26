@@ -1,0 +1,24 @@
+CONTRIBUTION – MEMBER 1
+
+Course: ICT1202 – Programming Fundamentals
+Cohort: Evening
+Group: E-G05
+Case: 12 – Version F
+Name: NABAASA YVONNE
+Role: Group Leader, IPO Documentation and Main Program Development
+
+Work Contributed
+
+Created and managed the group's GitHub repository.
+Developed the main C program for the assigned problem.
+Prepared the README documentation.
+Prepared the IPO documentation.
+Uploaded the program and test evidence to GitHub.
+Coordinated the division of coursework responsibilities among group members.
+
+GitHub Contributions
+
+Commit 1273c2c – Added the Version F program, README and test evidence.
+Commit 4557ed4 – Added IPO documentation.
+
+Declaration: I confirm that the work listed above represents my personal contributions to the group coursework.
