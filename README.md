@@ -1,17 +1,17 @@
-# ICT1202-CW1-G05
+ICT1202-CW1-G05
 
-## Mobile Savings System – Case 12, Version F
+Mobile Savings System – Case 12, Version F
 
-**Course:** ICT 1202 – Programming Fundamentals  
-**Group:** 05  
-**Cohort:** Evening  
-**Programming Language:** C  
-**Compiler:** Dev-C++
+Course: ICT 1202 – Programming Fundamentals  
+Group: 05  
+Cohort: Evening  
+Programming Language: C  
+Compiler:** Dev-C++
 
-## Project Description
+Project Description
 This program calculates savings interest based on the customer's savings balance and determines the penalty for early withdrawal.
 
-## Interest Rates
+Interest Rates
 
 | Savings Balance (UGX) | Interest Rate |
 |---|---:|
@@ -20,11 +20,11 @@ This program calculates savings interest based on the customer's savings balance
 | 1,000,000–4,999,999 | 2% |
 | 5,000,000–10,000,000 | 3% |
 
-## Early Withdrawal
+Early Withdrawal
 An early withdrawal penalty of UGX 5,000 is applied.
 Net interest cannot be less than zero.
 
-## Program Outputs
+Program Outputs
 - Savings balance
 - Interest rate
 - Calculated interest
@@ -32,7 +32,7 @@ Net interest cannot be less than zero.
 - Net interest
 - New savings balance
 
-## Project Structure
+Project Structure
 - src/ - C source code
 - tests/ - Program testing screenshots
 - analysis/ - Problem analysis
