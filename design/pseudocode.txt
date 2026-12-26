@@ -1,0 +1,63 @@
+PSEUDOCODE
+Course: ICT1202 – Programming Fundamentals  
+Cohort: Evening  
+Group: E-G05  
+Case: 12  
+Version: F  
+Project: Mobile Savings System  
+Client: Mobile Money Agent
+
+START
+
+1. Display the program title, client name and group number.
+
+2. Ask the customer to enter their savings balance in UGX.
+
+3. Read the savings balance.
+
+4. Check whether the balance is valid.
+   - If the balance is below the minimum balance or above the maximum balance:
+     - Display an error message.
+     - Stop the program.
+   - Otherwise, continue.
+
+5. Determine the applicable interest rate according to the customer's balance band.
+
+6. Calculate the interest using the applicable rate.
+
+7. Ask the customer whether they are withdrawing money early.
+   - Enter 1 for YES.
+   - Enter 0 for NO.
+
+8. Read the withdrawal choice.
+
+9. Validate the withdrawal choice.
+   - If the choice is not 0 or 1:
+     - Display an error message.
+     - Stop the program.
+
+10. Determine the penalty.
+    - If early withdrawal is YES:
+      - Calculate the penalty according to the specified penalty rule.
+    - Otherwise:
+      - Set the penalty to zero.
+
+11. Calculate net interest:
+
+    Net Interest = Interest - Penalty.
+
+12. If net interest is less than zero, set it to zero.
+
+13. Calculate the new savings balance:
+
+    New Balance = Original Balance + Net Interest.
+
+14. Display the transaction receipt showing:
+    - Original savings balance.
+    - Applicable interest rate.
+    - Calculated interest.
+    - Early withdrawal penalty.
+    - Net interest.
+    - New savings balance.
+
+STOP
