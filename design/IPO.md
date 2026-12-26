@@ -1,22 +1,22 @@
-\# INPUT – PROCESSING – OUTPUT (IPO)
+INPUT – PROCESSING – OUTPUT (IPO)
 
 
 
-\*\*Project Title:\*\* Mobile Savings System  
+Project Title: Mobile Savings System
 
-\*\*Course:\*\* ICT1202 – Programming Fundamentals  
+Course: ICT1202 – Programming Fundamentals
 
-\*\*Group:\*\* 05  
+Group: 05
 
-\*\*Cohort:\*\* Evening  
+Cohort: Evening
 
-\*\*Case:\*\* 12  
+Case: 12
 
-\*\*Version:\*\* F
+Version: F
 
 
 
-\## 1. INPUT
+&#x20;1. INPUT
 
 \- Savings balance in Uganda Shillings (UGX).
 
@@ -24,7 +24,7 @@
 
 
 
-\## 2. PROCESSING
+&#x20;2. PROCESSING
 
 1\. Accept the savings balance from the user.
 
@@ -52,7 +52,7 @@
 
 
 
-\## 3. OUTPUT
+&#x20;3. OUTPUT
 
 \- Original savings balance.
 
