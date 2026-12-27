@@ -1,0 +1,19 @@
+MEMBER CONTRIBUTION STATEMENT
+
+Name: Mutebi Nasir
+
+Reg no: VU-BIT-2607-4358-EVE
+
+Member Number: 04
+
+Assigned Role: Program Tester
+
+Assigned Tasks:
+
+1. Execute test rows 0-4 using the group's C program.
+2. Verify actual outputs against expected outputs.
+3. Capture screenshots of each test case as evidence.
+4. Save the testing evidence in the appropriate project folder.
+5. Document the testing activities and results.
+6. Commit and push my individual work to the group GitHub repository.
+Status: In progress.
