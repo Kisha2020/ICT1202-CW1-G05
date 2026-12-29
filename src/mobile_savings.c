@@ -37,25 +37,40 @@ int main()
     printf("====================================\n");
 
     /* Input 1: Savings balance */
-    printf("Enter savings balance (UGX): ");
-    scanf("%d", &balance);
+printf("Enter savings balance (UGX): ");
 
+if (scanf("%d", &balance) != 1)
+{
+    printf("Rejected: Invalid savings balance input. Enter numbers only.\n");
+    printf("No slip or total will be printed.\n");
+    return 0;
+}
     /* Validate savings balance */
     if (balance < MIN_BALANCE || balance > MAX_BALANCE)
-    {
-        printf("Rejected: Savings balance must be a whole number from 0 to 10,000,000 UGX. No slip is printed.\n");
-        return 0;
+{
+    printf("Rejected: Invalid savings balance entered.\n");
+    printf("The balance must be between 0 and 10,000,000 UGX.\n");
+    printf("No slip or total will be printed.\n");
+    return 0;
     }
 
     /* Input 2: Early withdrawal */
-    printf("Was money withdrawn early? (1 = Yes, 0 = No): ");
-    scanf("%d", &earlyWithdrawal);
+  printf("Was money withdrawn early? (1 = Yes, 0 = No): ");
+
+if (scanf("%d", &earlyWithdrawal) != 1)
+{
+    printf("Rejected: Invalid early withdrawal input. Enter 1 or 0 only.\n");
+    printf("No slip or total will be printed.\n");
+    return 0;
+}
 
     /* Validate early withdrawal */
     if (earlyWithdrawal != 1 && earlyWithdrawal != 0)
-    {
-        printf("Rejected: Money withdrawn early must be 1 or 0. No slip is printed.\n");
-        return 0;
+{
+    printf("Rejected: Invalid early withdrawal input entered.\n");
+    printf("Enter 1 for Yes or 0 for No.\n");
+    printf("No slip or total will be printed.\n");
+    return 0;
     }
 
     /* Determine interest rate */
