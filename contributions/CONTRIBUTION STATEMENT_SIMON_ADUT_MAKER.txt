@@ -1,0 +1,33 @@
+MEMBER CONTRIBUTION STATEMENT
+
+Name: SIMON ADUT MAKER ROBA
+
+Reg No: VU-BIT-2607-4110-EVE
+
+Member Number: 8
+
+Assigned Role: Program Tester and Adviser on technical design  
+
+Assigned Tasks:
+
+1. Execute all 10 test rows using the group's C program.
+
+2. Compare actual outputs with the expected outputs.
+
+3. Capture screenshots of each test case as evidence.
+
+4. Save testing evidence in the appropriate project folder.
+
+5. Document testing activities, errors identified, and corrections made.
+
+6. Commit and push my individual testing work to the group GitHub repository.
+
+Testing Findings:
+
+1. During the first test, I discovered that the program accepted character inputs even though they were not required.
+
+2. I advised the coder to improve input validation by rejecting non-numeric characters and accepting only valid integer inputs.
+
+3. During the second test, the input validation issue had been corrected, and all test cases passed successfully.
+
+Status: Completed.
