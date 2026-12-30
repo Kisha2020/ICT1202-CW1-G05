@@ -4,8 +4,8 @@ Course: ICT1202 – Programming Fundamentals
 Project Title: Mobile Savings System  
 Case: 12 – Version F  
 Group: E-G05 – Evening Cohort  
-Member Name: [HUMURA HUMPHREY]  
-Registration Number [VU-DIT-2607-1100-EVE]  
+Member Name: HUMURA HUMPHREY  
+Registration Number VU-DIT-2607-1100-EVE  
 Assigned Role: Design Decisions Documentation
 
  1. Introduction
