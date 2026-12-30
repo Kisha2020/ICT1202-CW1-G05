@@ -1,0 +1,38 @@
+PROBLEM ANALYSIS
+
+Course: ICT 1202 – Programming Fundamentals  
+Group: E-G05 – Evening Cohort  
+Case: 12 
+Version: F  
+Project: Mobile Savings System
+
+1. Problem Description
+
+The project involves developing a Mobile Savings System for a mobile money agent. The system is designed to calculate interest earned by customers based on their savings balances.
+
+It also considers early withdrawals and applies the appropriate penalty before calculating the customer's final savings balance.
+
+2. Problem Statement
+
+Calculating savings interest and early withdrawal penalties manually can lead to errors. Therefore, a computer program is required to perform the calculations accurately and display the results.
+
+3. Project Objectives
+
+The objectives are:
+
+1. To develop a C program for calculating savings interest.
+2. To determine interest rates according to savings balance bands.
+3. To validate customer savings information.
+4. To calculate early withdrawal penalties.
+5. To calculate net interest and the new savings balance.
+6. To display accurate transaction information.
+
+4. Proposed Solution
+
+A C program is developed to accept the customer's savings balance and early withdrawal information.
+
+The program validates the inputs, determines the applicable interest rate, calculates interest, determines the penalty and displays the final savings information.
+
+5. Conclusion
+
+The proposed Mobile Savings System provides a simple way of calculating savings interest and early withdrawal penalties using computer programming.
