@@ -46,7 +46,7 @@ Early Withdrawal
 
 An early withdrawal penalty is calculated as a percentage of the gross interest earned.
 
-The applicable penalty percentage is determined by the program.
+The applicable penalty percentage is determined by the program .
 
 Net interest is calculated after deducting the penalty.
 
