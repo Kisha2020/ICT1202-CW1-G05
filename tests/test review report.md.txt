@@ -1,0 +1,136 @@
+# C SOURCE CODE TESTING AND REVIEW REPORT
+
+Course: ICT 1202 – Coursework One  
+Project: Mobile Savings System  
+Case: 12 – Version F  
+Group: Evening Cohort – Group 05  
+Task: C Source Code Testing and Review  
+Member: LUKUYAMUZI RAYMOND MARK
+
+ 1. Introduction
+
+This report presents the review of the C source code developed for the Mobile Savings System under Case 12, Version F.
+
+The purpose of this review is to assess the program's structure, logic, input validation, interest calculations, early withdrawal penalty and final balance computation.
+
+The review also considers the existing testing evidence submitted by other group members for Rows 0–9.
+
+ 2. Source Code Reviewed
+
+The source code reviewed was:
+
+`src/mobile savings.c`
+
+The program was developed using the C programming language. It allows a mobile money agent to enter a customer's savings balance and indicate whether an early withdrawal was made.
+
+The system then determines the applicable interest rate, calculates interest, applies any withdrawal penalty and displays the final savings balance.
+
+ 3. Review of Program Structure
+
+The following components were identified in the source code:
+
+- Header file inclusion using `stdio.h`.
+- Named constants for minimum and maximum balances.
+- Defined interest rate constants.
+- Variables for storing balances, interest and penalties.
+- Conditional statements for determining interest rates.
+- Input validation using `scanf()`.
+- Arithmetic operations for calculating interest and final balance.
+- Receipt display using `printf()`.
+
+The program is organised into logical sections, making it easier to understand and maintain.
+
+ 4. Review of Input Validation
+
+The program contains input validation mechanisms to prevent incorrect information from being processed.
+
+The following checks were identified:
+
+1. It checks whether the savings balance entered is numeric.
+2. It rejects balances below zero.
+3. It rejects balances above UGX 10,000,000.
+4. It checks whether the early withdrawal response is either 1 or 0.
+5. It stops processing when invalid input is detected.
+
+These checks improve the reliability of the system.
+
+ 5. Review of Interest Calculations
+
+The program uses conditional statements to determine the interest rate based on the savings balance.
+
+The interest is calculated using:
+
+`interest = balance * interest Rate / 100;`
+
+The source code defines four interest rates and four balance categories.
+
+The calculation logic should be compared with the original lecturer's Case 12, Version F requirements to confirm that all balance boundaries and applicable rates are correctly implemented.
+
+ 6. Review of Early Withdrawal Penalty
+
+The program uses a named constant to represent the early withdrawal penalty.
+
+When early withdrawal is indicated, the penalty is deducted from the calculated interest.
+
+The program also checks whether the resulting net interest is negative. If it is negative, the program sets net interest to zero.
+
+This prevents the penalty from reducing the original savings balance.
+
+The penalty amount and its application should be verified against the lecturer's original requirements.
+
+ 7. Review of Final Balance Calculation
+
+The program calculates net interest by subtracting the penalty from the calculated interest.
+
+The new balance is then determined using:
+
+`new Balance = balance + net Interest;`
+
+The resulting balance is displayed together with the original savings balance, interest rate, calculated interest and penalty.
+
+This makes the transaction information clear to the user.
+
+ 8. Review of Existing Testing Evidence
+
+The testing screenshots and results for Rows 0–9 were reviewed.
+
+The existing evidence was checked to establish whether the recorded results correspond with the expected outputs.
+
+The review focused on:
+
+- Completeness of the testing evidence.
+- Consistency of the displayed results.
+- Correctness of the calculations shown.
+- Proper handling of the tested input conditions.
+
+The existing testing evidence is maintained as part of the group's testing documentation.
+
+## 9. Findings and Recommendations
+
+The following observations were made during the source code review:
+
+**Strengths**
+- The program uses named constants.
+- It has clearly labelled sections.
+- It contains basic input validation.
+- It uses conditional statements to determine interest rates.
+- It calculates and displays the final savings balance.
+- It provides clear transaction information.
+
+**Recommendations**
+1. Improve input validation to handle inputs containing unexpected characters.
+2. Ensure that all interest rate boundaries match the lecturer's requirements.
+3. Confirm that the early withdrawal penalty follows the specified coursework rules.
+4. Consider using appropriate numeric data types for financial calculations.
+5. Maintain clear comments and consistent indentation throughout the program.
+6. Continue maintaining organised testing screenshots and reports.
+
+ 10. Conclusion
+
+The review established that the Mobile Savings System contains the main components required to process savings information, calculate interest, apply an early withdrawal penalty and display the final balance.
+
+The source code has a clear structure and includes basic validation mechanisms.
+
+Further attention should be given to confirming the calculation rules against the original coursework instructions and improving input validation.
+
+This review contributes to the overall quality assurance of the group's Mobile Savings System and supports the preparation of the final coursework submission.

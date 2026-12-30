@@ -1,0 +1,61 @@
+# MEMBER CONTRIBUTION REPORT
+
+Course: ICT 1202 – Coursework One  
+Project: Mobile Savings System  
+Case: 12 – Version F  
+Group: Evening Cohort – Group 05
+
+Member Name: LUKYAMUZI RAYMOND MARK  
+Member Number: VU-BAE-464-2607-EVE  
+Assigned Role: C Source Code Testing and Review
+
+ 1. Assigned Responsibility
+
+I was assigned the responsibility of reviewing the C source code and supporting the testing and quality assurance of the Mobile Savings System.
+
+My role was to examine the program structure, review its calculations, assess input validation and examine the testing evidence submitted by other group members.
+
+ 2. Activities Performed
+
+I carried out the following activities:
+
+1. Accessed the group's GitHub repository and obtained the latest project files.
+2. Located and reviewed the main C source file, `mobile_savings.c`.
+3. Examined the program structure and the use of named constants and variables.
+4. Reviewed the input validation mechanisms for savings balances and early withdrawal selections.
+5. Examined the interest rate determination and calculation logic.
+6. Reviewed the early withdrawal penalty calculation.
+7. Examined the final balance calculation and receipt display.
+8. Reviewed the existing testing screenshots and results for Rows 0–9 submitted by other group members.
+9. Identified areas that require further verification and improvement.
+10. Prepared a C source code testing and review report.
+
+ 3. Deliverables
+
+The following work was prepared as part of my contribution:
+
+- C source code review.
+- Input validation assessment.
+- Interest calculation and penalty logic assessment.
+- Review of existing Rows 0–9 testing evidence.
+- Testing and review documentation.
+
+File submitted: `test review report.md`
+
+ 4. Skills and Knowledge Gained
+
+Through this assignment, I gained experience in:
+
+- Reviewing C source code.
+- Understanding conditional statements and arithmetic operations.
+- Identifying possible programming errors.
+- Assessing input validation.
+- Using GitHub to access and manage group project files.
+- Preparing software testing and review documentation.
+- Working collaboratively in a programming project.
+
+ 5. Conclusion
+
+I contributed to the group's Mobile Savings System by reviewing the C source code, examining the existing testing evidence and documenting findings and recommendations.
+
+My contribution supported the quality assurance process and helped identify areas requiring further verification before final submission.
