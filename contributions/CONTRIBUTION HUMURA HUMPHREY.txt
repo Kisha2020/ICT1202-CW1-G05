@@ -10,7 +10,7 @@ Assigned Role: Design Decisions Documentation
 
  1. Introduction
 
-I was assigned the responsibility of preparing the Design Decisions documentation for the Mobile Savings System project. My role involved explaining the major design choices made when developing the system and documenting how the program handles inputs, processing, validation and outputs.
+I was assigned the responsibility of preparing the Design Decisions documentation for the Mobile Savings System project together with my colleague Rahim who were assigned to do the same task. My role involved explaining the major design choices made when developing the system and documenting how the program handles inputs, processing, validation and outputs.
 
  2. Activities Performed
 
