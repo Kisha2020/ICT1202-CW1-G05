@@ -31,6 +31,5 @@ Screenshots for the five tests are saved in the repository's tests folder as row
 - Actual outputs were compared with expected outputs.
 - All five test cases passed based on the recorded results.
 - The tests covered different account balance ranges and early withdrawal conditions.
-- The screenshots in the tests folder should be checked against the recorded outputs before final submission.
 
 
