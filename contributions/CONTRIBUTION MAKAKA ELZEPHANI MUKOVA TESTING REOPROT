@@ -1,4 +1,19 @@
-testing report 
+  TESTING REPORT – ROWS 0–4
 
-Course: ICT1202 – Programming Fundamentals 
-Project Title:   
+Course: ICT1202 – Programming Fundamentals  
+Group: E-G05 – Group 10  
+Tester:Makaka Elzephani Mukova VU-BCS-2607-3549-EVE 
+
+| Test row | Input used | Expected result | Actual result | Status |
+|---|---|---|---|---|
+| 0 | [Enter test data] | [Expected output] | [Actual output] | [Pass/Fail] |
+| 1 | [Enter test data] | [Expected output] | [Actual output] | [Pass/Fail] |
+| 2 | [Enter test data] | [Expected output] | [Actual output] | [Pass/Fail] |
+| 3 | [Enter test data] | [Expected output] | [Actual output] | [Pass/Fail] |
+| 4 | [Enter test data] | [Expected output] | [Actual output] | [Pass/Fail] |
+
+ Evidence
+Save the actual screenshots in the `tests` folder. Use filenames that identify the row and tester.
+
+Conclusion
+[Summarise the actual testing results and any errors discovered.]
