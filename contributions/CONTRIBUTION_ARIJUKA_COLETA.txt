@@ -1,0 +1,29 @@
+VICTORIA UNIVERSITY – ICT1202 PROGRAMMING FUNDAMENTALS
+COURSEWORK ONE – INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: Arijuka Coleta
+Group: E-G05
+Cohort: Evening
+Reg No:VU-BCS-2607-0581-EVE
+Case: 12
+Version: F
+Project: Mobile Savings System
+Assigned role: Flowchart Designer
+
+Contribution record:
+- Prepared the program flowchart structure for the Mobile Savings System.
+- Represented the program start, input, processing, decision and output stages.
+- Included the balance-validation and withdrawal-choice decision paths.
+- Included interest, penalty, net-interest and new-balance processing stages.
+- Prepared the coursework folder structure and supporting draft materials for group review.
+
+Files associated with this work:
+- design/flowchart.pdf
+- design/pseudocode.txt (draft for group review)
+- analysis/IPO_and_rules.txt (draft for group review)
+
+Declaration:
+I confirm that the contribution details above should be checked and amended to reflect the work I personally completed and the final work accepted by the group.
+
+Signature: Arijuka Coleta
+Date: __________________
