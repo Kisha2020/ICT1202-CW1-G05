@@ -1,0 +1,71 @@
+ INDIVIDUAL CONTRIBUTION REPORT
+
+Course: ICT1202 – Programming Fundamentals  
+Project Title: Mobile Savings System  
+Case: 12 – Version F  
+Group: E-G05 – Evening Cohort  
+Member Name: SSERUGO RAHIM
+Registration Number VU-BIT-2607-4650-EVE  
+Assigned Role: Design Decisions Documentation
+
+ 1. Introduction
+
+I was assigned the responsibility of preparing the Design Decisions documentation for the Mobile Savings System project together with my colleague Humphrey. My role involved explaining the major design choices made when developing the system and documenting how the program handles inputs, processing, validation and outputs.
+
+ 2. Activities Performed
+
+The following activities were carried out:
+
+1. Reviewed the project requirements in the README file.
+2. Examined the existing C source code to understand the system's structure.
+3. Reviewed the IPO diagram and pseudocode to understand the program's processing steps.
+4. Documented the choice of the C programming language.
+5. Identified and documented the required program inputs.
+6. Explained the input validation decisions.
+7. Documented the savings balance bands and applicable interest rates.
+8. Explained the interest, early withdrawal penalty and new balance calculations.
+9. Documented the expected outputs displayed on the savings slip.
+10. Prepared the Design Decisions document for inclusion in the group's GitHub repository.
+
+ 3. Files Used and Reviewed
+
+- README.md
+- src/mobile_savings.c
+- design/IPO.md
+- design/pseudocode.txt
+
+ 4. Design Decisions Documented
+
+The following design areas were covered:
+
+- Selection of C as the programming language.
+- Use of integer variables to store savings balances and calculations.
+- Validation of savings balances between UGX 0 and UGX 10,000,000.
+- Use of 1 and 0 to represent early withdrawal choices.
+- Application of conditional statements to determine interest rates.
+- Calculation of interest and early withdrawal penalties.
+- Display of the final savings slip.
+
+5. Challenges Encountered
+
+- Understanding how the different parts of the program work together.
+- Ensuring that the design documentation agrees with the actual source code.
+- Explaining the calculation and validation decisions clearly
+
+ 6. Skills and Knowledge Gained
+
+Through this task, I improved my skills in:
+
+- Program design and documentation.
+- Understanding C programming structures.
+- Analyzing program inputs, processes and outputs.
+- Technical writing.
+- Using Git and GitHub for collaborative coursework.
+
+7. Deliverable
+
+File prepared: design/Design_Decisions.txt
+
+8. Conclusion
+
+The task helped me understand the importance of documenting programming decisions. The Design Decisions document explains the choices made in developing the Mobile Savings System and provides a reference for understanding how the program operates.
