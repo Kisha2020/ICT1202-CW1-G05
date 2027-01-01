@@ -64,7 +64,7 @@ Through this task, I improved my skills in:
 
 7. Deliverable
 
-File prepared: design/Design_Decisions.md
+File prepared: design/Design_Decisions.txt
 
 8. Conclusion
 
