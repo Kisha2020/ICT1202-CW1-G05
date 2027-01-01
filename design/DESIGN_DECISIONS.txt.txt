@@ -1,0 +1,45 @@
+DESIGN_DECISIONS.txt
+ICT 1202 PROGRAMMING FUNDAMENTALS – COURSEWORK ONE
+GROUP: EVENING E-G05
+CASE 12: MOBILE MONEY CHARGES
+VERSION F: MOBILE SAVINGS
+CLIENT: A MOBILE MONEY AGENT
+
+Decision 1: How to store money amounts
+We chose: Integer variables (long long) for money amounts in whole Uganda shillings.
+We also considered: float or double.
+Why: The supplied test data uses whole UGX amounts. Integer storage avoids fractional-shilling rounding and long  safely accommodates the balances and calculated totals in this case.
+
+Decision 2: How to select the interest rate
+We chose: An if / else-if / else structure to test the balance bands.
+We also considered: switch.
+Why: The interest rate depends on numeric ranges rather than a small set of fixed category codes. Conditional range tests clearly handle the inclusive band limits.
+
+Decision 3: How to represent early withdrawal
+We chose: An integer code where 1 means Yes and 0 means No.
+Why: The test-data sheet specifies 1 for early withdrawal and 0 for no early withdrawal. Using the same codes makes the program consistent with the supplied test cases.
+
+Decision 4: How to apply the early-withdrawal penalty
+We chose: Subtract UGX 5,000 from gross interest when early withdrawal is selected.
+We also considered: Subtracting the penalty from the original savings balance.
+Why: Version F states that the penalty is deducted from interest, not from the customer’s savings balance. Therefore, the original balance must remain protected.
+
+Decision 5: What happens when the penalty is greater than the interest
+We chose: Set net interest to zero if gross interest minus the penalty is negative.
+We also considered: Allowing a negative net-interest amount to reduce the savings balance.
+Why: The Version F rule says the penalty is taken off interest and does not reduce savings. The zero floor prevents a customer from losing part of the original savings balance. This is also necessary for the supplied early-withdrawal test where the gross interest is less than UGX 5,000.
+
+Decision 6: How to validate the savings balance
+We chose: Accept only whole-number balances from UGX 0 to UGX 10,000,000 inclusive, and reject values outside that range.
+We also considered: Accepting every non-negative amount.
+Why: The Version F test-data sheet defines the permitted balance range. Checking both limits prevents calculations on invalid values and ensures the boundary values are handled correctly.
+
+Decision 7: How to validate the early-withdrawal code
+We chose: Accept only 0 or 1 and reject any other code.
+We also considered: Treating every non-zero value as Yes.
+Why: Treating any non-zero number as Yes would incorrectly accept an invalid code such as 2. Explicit validation follows the test-data sheet and produces a helpful error message for impossible input.
+
+Decision 8: How to present the result
+We chose: Print a clearly labelled savings slip showing the original balance, interest rate, gross interest, penalty, net interest and new balance.
+We also considered: Printing only the final balance.
+Why: Showing each component makes the calculation transparent to the customer and allows the result to be checked against the lecturer’s test-data sheet.
